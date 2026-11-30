@@ -104,6 +104,7 @@
     letter-spacing: 0.02em;
   }
   .ta-title-sub {
+    white-space: nowrap; /* 12月号: 英語の月名が長いと「表」だけが次の行に落ちるため、副題をまとめて折り返す */
     font-size: 9.5pt;
     font-weight: 700;
     color: var(--teal-deep);
