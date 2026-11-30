@@ -299,40 +299,19 @@
       "date": "2026-12-28",
       "is_holiday": false,
       "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-29",
       "is_holiday": false,
       "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-30",
       "is_holiday": false,
       "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
+      "events": []
     },
     {
       "date": "2026-12-31",
