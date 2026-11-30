@@ -1,12 +1,12 @@
 {
   "meta": {
     "year": 2026,
-    "month": 10,
-    "month_en": "October",
-    "month_jp": "神無月",
-    "issue_label": "2026年10月号",
-    "issue_no_short": "No. 10",
-    "publish_date": "2026.10.01",
+    "month": 12,
+    "month_en": "December",
+    "month_jp": "師走",
+    "issue_label": "2026年12月号",
+    "issue_no_short": "No. 12",
+    "publish_date": "2026.12.01",
     "title_main": "スクーミーワールドカレンダー",
     "title_sub": "／ 放課後スクーミー部予定表",
     "publisher": "株式会社スクーミー",
@@ -15,13 +15,7 @@
   },
   "daily": [
     {
-      "date": "2026-10-01",
-      "is_holiday": false,
-      "tag": "",
-      "events": []
-    },
-    {
-      "date": "2026-10-02",
+      "date": "2026-12-01",
       "is_holiday": false,
       "tag": "",
       "events": [
@@ -34,287 +28,135 @@
       ]
     },
     {
-      "date": "2026-10-03",
+      "date": "2026-12-02",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "is_holiday": false,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-04",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
       "is_holiday": true,
       "tag": "",
       "events": []
     },
     {
-      "date": "2026-10-04",
+      "date": "2026-12-06",
+      "is_holiday": true,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-07",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "is_holiday": false,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-11",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
       "is_holiday": true,
       "tag": "",
       "events": [
         {
           "type": "event",
-          "title": "デジタルの日 in 鹿児島",
-          "time": "9:00~17:00",
-          "contents": "ローリングローバーと自販機のワークショップを行います"
+          "title": "カインズ水耕栽培フェスタ 幕張店",
+          "time": "10:00~16:25",
+          "contents": "水耕栽培の体験"
         }
       ]
     },
     {
-      "date": "2026-10-05",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        },
-        {
-          "type": "special",
-          "title": "ダイフェスタ 予選 第2日程 結果発表",
-          "time": "",
-          "contents": "通過チームを発表します"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-06",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        },
-        {
-          "type": "contest",
-          "title": "ダイフェスタ 予選 第3日程",
-          "time": "16:00-18:00",
-          "contents": "オンラインでピッチ審査"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-07",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        },
-        {
-          "type": "contest",
-          "title": "ダイフェスタ 予選 第3日程",
-          "time": "16:00-18:00",
-          "contents": "オンラインでピッチ審査"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-08",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "contest",
-          "title": "ダイフェスタ 予選 第3日程",
-          "time": "16:00-18:00",
-          "contents": "オンラインでピッチ審査"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-09",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        },
-        {
-          "type": "contest",
-          "title": "ダイフェスタ 予選 第3日程",
-          "time": "16:00-18:00",
-          "contents": "オンラインでピッチ審査"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-10",
-      "is_holiday": true,
-      "tag": "",
-      "events": []
-    },
-    {
-      "date": "2026-10-11",
-      "is_holiday": true,
-      "tag": "",
-      "events": []
-    },
-    {
-      "date": "2026-10-12",
-      "is_holiday": true,
-      "tag": "",
-      "events": [
-        {
-          "type": "holiday",
-          "title": "スポーツの日",
-          "time": "",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-13",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        },
-        {
-          "type": "special",
-          "title": "ダイフェスタ 本戦出場チーム発表",
-          "time": "",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-14",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-15",
-      "is_holiday": false,
-      "tag": "",
-      "events": []
-    },
-    {
-      "date": "2026-10-16",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-17",
-      "is_holiday": true,
-      "tag": "",
-      "events": []
-    },
-    {
-      "date": "2026-10-18",
-      "is_holiday": true,
-      "tag": "",
-      "events": []
-    },
-    {
-      "date": "2026-10-19",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-20",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-21",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-22",
-      "is_holiday": false,
-      "tag": "",
-      "events": []
-    },
-    {
-      "date": "2026-10-23",
-      "is_holiday": false,
-      "tag": "",
-      "events": [
-        {
-          "type": "bukatsu",
-          "title": "放課後スクーミー部",
-          "time": "16:00-18:00",
-          "contents": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-10-24",
+      "date": "2026-12-13",
       "is_holiday": true,
       "tag": "",
       "events": [
         {
           "type": "event",
-          "title": "ATCロボットストリート",
-          "time": "9:00~17:00",
-          "contents": "ローリングローバーの体験ができます"
+          "title": "カインズ水耕栽培フェスタ 昭島店",
+          "time": "10:00~16:25",
+          "contents": "水耕栽培の体験"
         }
       ]
     },
     {
-      "date": "2026-10-25",
-      "is_holiday": true,
-      "tag": "",
-      "events": [
-        {
-          "type": "event",
-          "title": "ATCロボットストリート",
-          "time": "9:00~17:00",
-          "contents": "ローリングローバーの体験ができます"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-26",
+      "date": "2026-12-14",
       "is_holiday": false,
       "tag": "",
       "events": [
@@ -327,7 +169,7 @@
       ]
     },
     {
-      "date": "2026-10-27",
+      "date": "2026-12-15",
       "is_holiday": false,
       "tag": "",
       "events": [
@@ -340,7 +182,7 @@
       ]
     },
     {
-      "date": "2026-10-28",
+      "date": "2026-12-16",
       "is_holiday": false,
       "tag": "",
       "events": [
@@ -353,13 +195,13 @@
       ]
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-12-17",
       "is_holiday": false,
       "tag": "",
       "events": []
     },
     {
-      "date": "2026-10-30",
+      "date": "2026-12-18",
       "is_holiday": false,
       "tag": "",
       "events": [
@@ -368,70 +210,158 @@
           "title": "放課後スクーミー部",
           "time": "16:00-18:00",
           "contents": ""
-        },
-        {
-          "type": "event",
-          "title": "九州産業大学 VISION DAY",
-          "time": "11:00~17:30",
-          "contents": "スクーミー×スポーツのブース"
         }
       ]
     },
     {
-      "date": "2026-10-31",
+      "date": "2026-12-19",
       "is_holiday": true,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-20",
+      "is_holiday": true,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-21",
+      "is_holiday": false,
       "tag": "",
       "events": [
         {
-          "type": "contest",
-          "title": "ダイフェスタ 本戦大会",
-          "time": "8:30~17:30",
-          "contents": "山梨大学で本戦を行います"
-        },
-        {
-          "type": "event",
-          "title": "九州産業大学 VISION DAY",
-          "time": "10:00~16:00",
-          "contents": "スクーミー×スポーツのブース"
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "is_holiday": false,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-25",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "is_holiday": true,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-27",
+      "is_holiday": true,
+      "tag": "",
+      "events": []
+    },
+    {
+      "date": "2026-12-28",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "is_holiday": false,
+      "tag": "",
+      "events": [
+        {
+          "type": "bukatsu",
+          "title": "放課後スクーミー部",
+          "time": "16:00-18:00",
+          "contents": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "is_holiday": false,
+      "tag": "",
+      "events": []
     }
   ],
   "pickup": [
     {
       "type": "event",
-      "date_label": "10/4（日）",
-      "time": "9:00~17:00",
-      "title": "デジタルの日2026 in 鹿児島",
-      "meta": "鹿児島県鹿児島市／鹿児島市・鹿児島銀行・かごしまデジタルスマートシティ推進協議会"
+      "date_label": "12/12（土）",
+      "time": "10:00~16:25",
+      "title": "カインズ水耕栽培フェスタ 幕張店",
+      "meta": "千葉県千葉市／株式会社カインズ・予約制"
     },
     {
       "type": "event",
-      "date_label": "10/24-25（土日）",
-      "time": "9:00~17:00",
-      "title": "ATCロボットストリート",
-      "meta": "大阪府大阪市（南港）／ATC（アジア太平洋トレードセンター株式会社）"
-    },
-    {
-      "type": "event",
-      "date_label": "10/30-31（金土）",
-      "time": "",
-      "title": "九州産業大学 VISION DAY 文×理×芸＝展",
-      "meta": "福岡県福岡市／スクーミー×スポーツのブース"
-    },
-    {
-      "type": "contest",
-      "date_label": "10/31（土）",
-      "time": "8:30~17:30",
-      "title": "第4回全国高等学校eDIY選手権大会 ダイフェスタ2026 本戦大会",
-      "meta": "山梨大学（山梨県甲府市）／一般社団法人 Mt.Fuji イノベーションエンジン・オンライン観覧あり"
+      "date_label": "12/13（日）",
+      "time": "10:00~16:25",
+      "title": "カインズ水耕栽培フェスタ 昭島店",
+      "meta": "東京都昭島市／株式会社カインズ・予約制"
     }
   ],
   "challenge": {
     "thema_prefix": "",
-    "thema_em": "10月は「寒暖差の季節」",
-    "thema_desc": "晴れた日の昼と夜で気温の差が大きくなる時期です。雲のない夜は地面の熱が空へ逃げ、明け方に冷え込みます（放射冷却）。",
-    "mission_html": "複数のスクーミースポットを繋いで<strong>「寒暖差マップ」</strong>をつくってみよう！ 温度センサーで1日の最高気温と最低気温を記録し、各地の差を比べます。晴れの日とくもりの日でも比べてみよう。",
+    "thema_em": "12月は「冬至の季節」",
+    "thema_desc": "12月22日ごろの冬至は、1年でいちばん昼が短い日です。太陽が低いところを通るため、日の出がおそく、日の入りが早くなります。",
+    "mission_html": "<strong>「日照マップ」</strong>をつくってみよう！ 複数のスクーミースポットを繋いで、明るさセンサーで朝と夕方の明るさを記録します。明るくなる時刻と暗くなる時刻を、学校ごとに比べてみよう。東の学校と西の学校で差が出るかな？",
     "mission_note": ""
   },
   "message": {
@@ -440,7 +370,7 @@
       "role": "顧問",
       "name": "カズ先生",
       "lang": "ja",
-      "text": "10月はダイフェスタ本戦の月です。作品を仕上げているチームは、放課後スクーミー部で見せ合いましょう。発表の練習相手になりますよ！"
+      "text": "12月は1年のまとめの月です。今年取ったデータや作った作品を見返して、来年やってみたいことを放課後スクーミー部で話しましょう！"
     },
     "coach": {
       "icon": "M",
@@ -452,16 +382,8 @@
   },
   "next": [
     {
-      "date_label": "11/1",
-      "html": "ダイフェスタ2026 競技大会＆交流会（山梨県甲府市）"
-    },
-    {
-      "date_label": "11/7-8",
-      "html": "青少年のための科学の祭典 第16回ひたちなか大会（茨城県ひたちなか市）"
-    },
-    {
-      "date_label": "11/14",
-      "html": "第34回 衛星設計コンテスト 最終審査会 企業展示（栃木県宇都宮市）"
+      "date_label": "1/23",
+      "html": "cluster Innovation Cup for youth 受賞イベント"
     }
   ]
 }
