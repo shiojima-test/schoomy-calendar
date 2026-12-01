@@ -177,10 +177,7 @@
     overflow: hidden;
     min-height: 0;
     position: relative;
-    /* マスの罫線（4mmおき）。グラデーションの細線は表示する画面の解像度によって線が抜け、間隔がばらばらに見えるため、SVGの線（太さ0.15mm）で描く */
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 400' preserveAspectRatio='none'%3E%3Crect x='0' y='385' width='100' height='15' fill='%23000' fill-opacity='0.07'/%3E%3C/svg%3E");
-    background-size: 100% 4mm;
-    background-position: 0 8mm;
+    background-image: none; /* 刷り上がりで罫線が出ない（これまでの号と同じ見た目） */
   }
   .day.empty { background-color: rgba(255,255,255,0.5); background-image: none; }
   .day-h { display: flex; justify-content: space-between; align-items: center; min-height: 4.5mm; }
@@ -244,7 +241,7 @@
     min-height: 0;
     overflow: hidden;
   }
-  .sidebar > * { flex: 1 0 auto; } /* 右の欄の下端をカレンダーの下端にそろえる（予定が少ない月に右下が空かないように） */
+  .sidebar > * { flex-shrink: 0; }
 
   .timeline-card {
     background: white;
