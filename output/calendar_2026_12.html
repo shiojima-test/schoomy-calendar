@@ -249,7 +249,7 @@
     min-height: 0;
     overflow: hidden;
   }
-  .sidebar > * { flex-shrink: 0; }
+  .sidebar > * { flex: 1 0 auto; } /* 右の欄の下端をカレンダーの下端にそろえる（予定が少ない月に右下が空かないように） */
 
   .timeline-card {
     background: white;
