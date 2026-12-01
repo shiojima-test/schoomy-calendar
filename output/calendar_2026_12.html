@@ -184,7 +184,9 @@
     overflow: hidden;
     min-height: 0;
     position: relative;
-    background-image: repeating-linear-gradient(to bottom, transparent, transparent 4mm, rgba(0,0,0,0.05) 4mm, rgba(0,0,0,0.05) calc(4mm + 0.3px));
+    /* マスの罫線（4mmおき）。グラデーションの細線は表示する画面の解像度によって線が抜け、間隔がばらばらに見えるため、SVGの線（太さ0.15mm）で描く */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 400' preserveAspectRatio='none'%3E%3Crect x='0' y='385' width='100' height='15' fill='%23000' fill-opacity='0.07'/%3E%3C/svg%3E");
+    background-size: 100% 4mm;
     background-position: 0 8mm;
   }
   .day.empty { background-color: rgba(255,255,255,0.5); background-image: none; }
@@ -565,8 +567,8 @@
           <div class="day"><div class="d">9</div><div class="ev-list"><div class="ev bukatsu">放課後<br>スクーミー部<span class="t">16:00-18:00</span></div></div></div>
           <div class="day"><div class="d">10</div></div>
           <div class="day"><div class="d">11</div><div class="ev-list"><div class="ev bukatsu">放課後<br>スクーミー部<span class="t">16:00-18:00</span></div></div></div>
-          <div class="day sat holiday-day"><div class="d">12</div><div class="ev-list"><div class="ev event">カインズ水耕栽培フェスタ 幕張店<span class="t">10:00~16:25</span></div><div class="ev-contents event">水耕栽培の体験</div></div></div>
-          <div class="day sun holiday-day"><div class="d">13</div><div class="ev-list"><div class="ev event">カインズ水耕栽培フェスタ 昭島店<span class="t">10:00~16:25</span></div><div class="ev-contents event">水耕栽培の体験</div></div></div>
+          <div class="day sat holiday-day"><div class="d">12</div><div class="ev-list"><div class="ev event">カインズ幕張店<span class="t">10:00~16:25</span></div><div class="ev-contents event">水耕栽培フェスタ</div></div></div>
+          <div class="day sun holiday-day"><div class="d">13</div><div class="ev-list"><div class="ev event">カインズ昭島店<span class="t">10:00~16:25</span></div><div class="ev-contents event">水耕栽培フェスタ</div></div></div>
         </div>
 
         <div class="week-row">
